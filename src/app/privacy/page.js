@@ -50,9 +50,9 @@ export default function Privacy() {
 
         <h2>4. Fonts</h2>
         <p>
-          This website uses the Google Font &quot;Inter&quot;, which is self-hosted and served directly
-          from this domain. No requests are made to Google servers, and no data is shared with Google
-          when loading fonts.
+          This website uses the Google Fonts &quot;JetBrains Mono&quot; and &quot;Plus Jakarta Sans&quot;,
+          which are self-hosted and served directly from this domain. No requests are made to Google
+          servers, and no data is shared with Google when loading fonts.
         </p>
 
         <h2>5. Cookies</h2>
