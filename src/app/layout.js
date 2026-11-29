@@ -105,7 +105,7 @@ export default function RootLayout({ children }) {
               CompTIA CySA+ certified.
             </p>
             <p>
-              <a href="mailto:m.nentwig98@web.de" style={{ color: '#00d4ff' }}>
+              <a href="mailto:moritz@mentlabs.de" style={{ color: '#00d4ff' }}>
                 Email
               </a>{' '}
               |{' '}

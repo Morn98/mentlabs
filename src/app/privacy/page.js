@@ -17,7 +17,7 @@ export default function Privacy() {
         <h2>1. Data Controller</h2>
         <p>
           Moritz Nentwig<br />
-          E-Mail: m.nentwig98@web.de
+          E-Mail: moritz@mentlabs.de
         </p>
 
         <h2>2. Hosting</h2>
@@ -71,7 +71,7 @@ export default function Privacy() {
         <p>
           Under the GDPR, you have the right to access, rectification, erasure, restriction of
           processing, data portability, and objection regarding your personal data. To exercise these
-          rights, contact: m.nentwig98@web.de
+          rights, contact: moritz@mentlabs.de
         </p>
 
         <h2>8. Changes</h2>

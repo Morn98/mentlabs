@@ -15,4 +15,4 @@ Unrelated to data science or non-technical roles.
 - [CompTIA CySA+ Badge](https://www.credly.com/badges/e30eb144-0612-41a2-a770-58f23940fb9f/public_url): Verified certification
 
 ## Contact
-- Email: m.nentwig98@web.de
+- Email: moritz@mentlabs.de

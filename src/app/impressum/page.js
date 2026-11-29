@@ -17,7 +17,7 @@ export default function Impressum() {
         <h2>Angaben gemäß § 5 DDG</h2>
         <p>
           Moritz Nentwig<br />
-          E-Mail: m.nentwig98@web.de
+          E-Mail: moritz@mentlabs.de
         </p>
 
         <h2>Verantwortlich für den Inhalt</h2>
