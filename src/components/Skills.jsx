@@ -22,61 +22,58 @@ const skillCategories = [
   }
 ];
 
-const certifications = [
+const featuredCertifications = [
   {
     name: 'CompTIA Cybersecurity Analyst (CySA+)',
     issuer: 'CompTIA',
     year: '2025',
-    description: 'Covers security operations, vulnerability management, incident response, and reporting. Includes malicious activity detection, vulnerability assessment, incident frameworks, SIEM tools, CVSS scoring, and threat intelligence.',
+    badge: 'Industry Certification',
+    description: 'Security operations, vulnerability management, incident response, SIEM, CVSS scoring, and threat intelligence.',
     link: 'https://www.credly.com/badges/e30eb144-0612-41a2-a770-58f23940fb9f/public_url'
-  },
+  }
+];
+
+const tryHackMePaths = [
   {
     name: 'Advanced Endpoint Investigations',
-    issuer: 'TryHackMe',
     year: '2025',
-    description: 'Investigate endpoint threats across Windows, Linux, macOS, and mobile platforms using memory, disk, and file system forensics. Analyze live memory and cold disk images through hands-on labs covering multiple file systems.',
+    description: 'Investigate endpoint threats across Windows, Linux, macOS, and mobile platforms using memory, disk, and file system forensics.',
     link: 'https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-AKTXRE1PVK.pdf'
   },
   {
     name: 'SOC Level 2',
-    issuer: 'TryHackMe',
     year: '2025',
-    description: 'The course covers security operations, introductory incident response, malware analysis, and threat hunting and threat emulation.',
+    description: 'Security operations, incident response, malware analysis, threat hunting, and threat emulation.',
     link: 'https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-EIE8WETEKR.pdf'
   },
   {
     name: 'CompTIA Pentest+',
-    issuer: 'TryHackMe',
     year: '2021',
-    description: 'Includes hands-on exercises aligned to PenTest+ exam objectives and provides practical exam preparation to help with Performance Based Questions.',
+    description: 'Hands-on exercises aligned to PenTest+ exam objectives.',
     link: 'https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-5RSBEP9MGJ.pdf'
   },
   {
     name: 'Offensive Pentesting',
-    issuer: 'TryHackMe',
     year: '2021',
-    description: 'Utilizes industry standard tools and provides training in offensive security through realistic attack scenarios. Includes supporting exercises and resources.',
+    description: 'Offensive security training through realistic attack scenarios.',
     link: 'https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-07KXFR53OH.pdf'
   },
   {
     name: 'Jr Penetration Tester',
-    issuer: 'TryHackMe',
     year: '2021',
-    description: 'Covers pentesting methodologies and tactics including enumeration, exploitation, and reporting. Provides realistic hands-on hacking exercises and instruction on industry security tools.',
+    description: 'Pentesting methodologies including enumeration, exploitation, and reporting.',
     link: 'https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-P485TZSJPU.pdf'
   },
   {
     name: 'Web Fundamentals',
-    issuer: 'TryHackMe',
     year: '2021',
-    description: 'Covers web fundamentals, major vulnerabilities, and web application assessments. Includes instruction on industry-used tools and practical knowledge for conducting security evaluations.',
+    description: 'Web application vulnerabilities and security assessment fundamentals.',
     link: 'https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-LVH7TD1K2G.pdf'
   },
   {
     name: 'Pre Security',
-    issuer: 'TryHackMe',
     year: '2021',
-    description: 'Covers cybersecurity basics, networking fundamentals and weaknesses, and common web attacks. Includes instruction on using the Linux operating system.',
+    description: 'Cybersecurity, networking, Linux, and common web attack fundamentals.',
     link: 'https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-I9DJ3EOSVM.pdf'
   }
 ];
@@ -104,24 +101,50 @@ const Skills = () => {
 
         <div className="certifications-section reveal">
           <h3 className="subsection-title">Certifications</h3>
-          <div className="certifications-list">
-            {certifications.map((cert, index) => (
-              <a
-                key={index}
-                href={cert.link}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="certification-row"
-              >
-                <div className="cert-info">
-                  <span className="cert-name">{cert.name}</span>
-                  <span className="cert-meta">
-                    {cert.issuer} · {cert.year}
-                  </span>
-                </div>
-                <FiExternalLink size={14} className="cert-link-icon" aria-hidden="true" />
-              </a>
-            ))}
+          <div className="certifications-container">
+            <div className="featured-certs">
+              {featuredCertifications.map((cert, index) => (
+                <a
+                  key={index}
+                  href={cert.link}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="featured-cert-card"
+                >
+                  <div className="featured-cert-header">
+                    <div className="cert-info">
+                      <span className="featured-cert-badge">{cert.badge}</span>
+                      <span className="featured-cert-name">{cert.name}</span>
+                      <span className="cert-meta">
+                        {cert.issuer} · {cert.year}
+                      </span>
+                    </div>
+                    <FiExternalLink size={16} className="cert-link-icon" aria-hidden="true" />
+                  </div>
+                  <p className="featured-cert-description">{cert.description}</p>
+                </a>
+              ))}
+            </div>
+
+            <div className="compact-certs-group">
+              <h4 className="compact-certs-label">TryHackMe Hands-On Paths</h4>
+              <div className="compact-certs-list">
+                {tryHackMePaths.map((cert, index) => (
+                  <a
+                    key={index}
+                    href={cert.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="compact-cert-chip"
+                    title={cert.description}
+                  >
+                    <span className="compact-cert-name">{cert.name}</span>
+                    <span className="compact-cert-year">{cert.year}</span>
+                    <FiExternalLink size={12} className="cert-link-icon" aria-hidden="true" />
+                  </a>
+                ))}
+              </div>
+            </div>
           </div>
         </div>
       </div>
