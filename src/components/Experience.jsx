@@ -12,11 +12,10 @@ const experiences = [
     startDate: '2026-01',
     type: 'professional',
     responsibilities: [
-      'Full-stack development of an AI-native platform for code visualization and validation',
-      'Building and integrating AI agent workflows for transparent, executable blueprints',
-      'Developing features that transform AI-generated code into visual, verifiable models',
-      'End-to-end feature development from concept to production in a fast-paced startup environment',
-      'Collaborating with founders and design partners to shape product direction and architecture'
+      'Full-stack development of an AI-native platform for visual, deterministic, and verifiable business logic',
+      'Designing and building ecosystem integrations — including Model Context Protocol (MCP) and custom n8n nodes — to expose executable blueprints to external workflows',
+      'End-to-end feature ownership from technical design to production rollout in a fast-paced startup environment',
+      'Collaborating closely with founders and design partners to shape product direction and system architecture'
     ]
   },
   {
