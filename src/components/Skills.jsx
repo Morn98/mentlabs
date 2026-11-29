@@ -6,11 +6,11 @@ import { FiExternalLink } from 'react-icons/fi';
 const skillCategories = [
   {
     title: 'Development',
-    skills: ['Java', 'Python', 'TypeScript', 'SQL', 'React', 'Next.js', 'Angular', 'Docker/Kubernetes & Microservices', 'CI/CD', 'Git', 'AI Development', 'Agentic Engineering'],
+    skills: ['TypeScript', 'React', 'Next.js', 'Node.js', 'Java', 'Python', 'PostgreSQL', 'Supabase (Auth & RLS)', 'Tailwind CSS', 'REST APIs', 'Stripe', 'Docker & Kubernetes', 'GitHub Actions / CI/CD'],
   },
   {
-    title: 'Enterprise Architecture',
-    skills: ['System Design & Integration',  'Security Architecture', 'Zero Trust Architecture', 'Defense in Depth', 'Data Protection Strategies', 'DORA Compliance', 'Enterprise Architecture Management']
+    title: 'AI & Automation',
+    skills: ['Agentic Engineering', 'Model Context Protocol (MCP)', 'Vercel AI SDK', 'LLM Integrations', 'n8n (Custom Nodes)'],
   },
   {
     title: 'Security Engineering',
@@ -19,6 +19,10 @@ const skillCategories = [
   {
     title: 'Security Operations',
     skills: ['Incident Response', 'Endpoint Detection & Response', 'Threat Intelligence', 'Firewall & Network Security', 'Vulnerability Scanning', 'Intrusion Detection']
+  },
+  {
+    title: 'Enterprise Architecture',
+    skills: ['System Design & Integration', 'Security Architecture', 'Zero Trust Architecture', 'Defense in Depth', 'Data Protection Strategies', 'DORA Compliance', 'Enterprise Architecture Management']
   }
 ];
 
