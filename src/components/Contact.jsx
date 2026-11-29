@@ -8,8 +8,8 @@ import { SiTryhackme } from 'react-icons/si';
 const contactMethods = [
   {
     name: 'Email',
-    value: 'm.nentwig98@web.de',
-    href: 'mailto:m.nentwig98@web.de',
+    value: 'moritz@mentlabs.de',
+    href: 'mailto:moritz@mentlabs.de',
     icon: <MdEmail size={20} aria-hidden="true" />,
   },
   {

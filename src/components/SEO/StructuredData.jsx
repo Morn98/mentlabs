@@ -9,7 +9,7 @@ const personSchema = {
   "image": "https://www.mentlabs.de/ment.jpeg",
   "jobTitle": "Software Developer & Security Engineer",
   "description": "Software developer and security engineer specializing in secure development, security architecture, and incident response. M.Sc. Computer Science (IT Security), CompTIA CySA+ certified.",
-  "email": "m.nentwig98@web.de",
+  "email": "moritz@mentlabs.de",
   "worksFor": {
     "@type": "Organization",
     "name": "LEAPTER GmbH"
@@ -164,7 +164,7 @@ const organizationSchema = {
     "latitude": 47.5494,
     "longitude": 9.6850
   },
-  "email": "m.nentwig98@web.de",
+  "email": "moritz@mentlabs.de",
   "sameAs": [
     "https://github.com/Morn98",
     "https://www.linkedin.com/in/moritz-nentwig"
