@@ -253,7 +253,7 @@ export const translations = {
           type: 'education',
           responsibilities: [
             'Specialization in IT Security',
-            'Masters Thesis: An Approach for Zero Trust in Container-Based Microservice Applications',
+            "Master's Thesis: An Approach for Zero Trust in Container-Based Microservice Applications",
             'GPA: 1.8',
           ],
         },
@@ -380,7 +380,7 @@ export const translations = {
     home: {
       subtitle: 'Softwareentwickler & Security Engineer',
       description:
-        'Software- & Security-Ingenieur aus Lindau am Bodensee. Ich entwickle und betreibe produktive Anwendungen, bei denen Sicherheit von Tag eins mitgedacht ist. M.Sc. Informatik (IT-Sicherheit) mit Erfahrung im Fintech- und Bankenumfeld.',
+        'Softwareentwickler und Security Engineer aus Lindau am Bodensee. Ich entwickle und betreibe Anwendungen für den Produktivbetrieb, bei denen Sicherheit von Anfang an mitgedacht ist. M.Sc. Informatik (IT-Sicherheit) mit Erfahrung im Fintech- und Bankenumfeld.',
       ctaProjects: 'Projekte ansehen',
       ctaContact: 'Kontakt aufnehmen',
       photoAlt: 'Moritz Nentwig - Softwareentwickler und Security Engineer',
@@ -457,7 +457,7 @@ export const translations = {
           name: 'CompTIA Cybersecurity Analyst (CySA+)',
           issuer: 'CompTIA',
           year: '2025',
-          badge: 'Industrie-Zertifizierung',
+          badge: 'Branchenzertifizierung',
           description:
             'Security Operations, Schwachstellenmanagement, Incident Response, SIEM, CVSS-Bewertung und Threat Intelligence.',
           link: 'https://www.credly.com/badges/e30eb144-0612-41a2-a770-58f23940fb9f/public_url',
@@ -524,7 +524,7 @@ export const translations = {
           type: 'professional',
           responsibilities: [
             'Full-Stack-Entwicklung einer KI-nativen Plattform für visuelle, deterministische und überprüfbare Geschäftslogik',
-            'Konzeption und Entwicklung von Ökosystem-Integrationen — darunter Model Context Protocol (MCP) und eigene n8n-Nodes — zur Anbindung ausführbarer Blueprints an externe Workflows',
+            'Konzeption und Entwicklung von Ökosystem-Integrationen – darunter Model Context Protocol (MCP) und eigene n8n-Nodes – zur Anbindung ausführbarer Blueprints an externe Workflows',
             'End-to-End-Feature-Verantwortung vom technischen Design bis zum Produktivbetrieb in einem dynamischen Startup-Umfeld',
             'Enge Zusammenarbeit mit Gründern und Design-Partnern zur Weiterentwicklung von Produktstrategie und Systemarchitektur',
           ],
@@ -568,7 +568,7 @@ export const translations = {
         {
           title: 'Masterand',
           company: 'ACTICO GmbH',
-          location: 'Immenstaad am Bodensee',
+          location: 'Immenstaad am Bodensee, Deutschland',
           period: 'Okt 2023 - Apr 2024',
           startDate: '2023-10',
           endDate: '2024-04',
@@ -580,7 +580,7 @@ export const translations = {
         {
           title: 'Werkstudent Softwareentwicklung',
           company: 'ACTICO GmbH',
-          location: 'Immenstaad am Bodensee',
+          location: 'Immenstaad am Bodensee, Deutschland',
           period: 'Jun 2022 - Sep 2023',
           startDate: '2022-06',
           endDate: '2023-09',
@@ -594,7 +594,7 @@ export const translations = {
           ],
         },
         {
-          title: 'Praktikum IT-Security Analyst',
+          title: 'IT-Security-Analyst (Praktikum)',
           company: 'MOGWAI Labs GmbH',
           location: 'Ulm, Deutschland',
           period: 'Mai 2021 - Okt 2021',
@@ -661,7 +661,7 @@ export const translations = {
           name: 'PoC Zero Trust in Container-Based Applications',
           period: '2023 - 2024',
           description:
-            'Proof of Concept meiner Masterarbeit zur Umsetzung von Zero-Trust-Sicherheitsprinzipien in containerbasierten Microservice-Architekturen — inklusive PKI-Identitäten, IAM-Richtlinien und Client-Posture-Prüfungen.',
+            'Proof of Concept meiner Masterarbeit zur Umsetzung von Zero-Trust-Sicherheitsprinzipien in containerbasierten Microservice-Architekturen – inklusive PKI-Identitäten, IAM-Richtlinien und Client-Posture-Prüfungen.',
           technologies: ['Java', 'Spring Boot', 'Docker'],
           highlights: ['PKI', 'IAM', 'Client Posture'],
         },
@@ -678,7 +678,7 @@ export const translations = {
           name: 'CarrierTracking',
           period: '2021',
           description:
-            'Digitale Ladungsträger-Verfolgung mittels 3D-Modellierung (Unity 3D), QR-Code-Positionierung und Echtzeit-Synchronisation zwischen realem Lagerlayout und digitalem Zwilling — beseitigt Abweichungen zwischen 2D-Planung und Hallenrealität.',
+            'Digitale Ladungsträger-Verfolgung mittels 3D-Modellierung (Unity 3D), QR-Code-Positionierung und Echtzeit-Synchronisation zwischen realem Lagerlayout und digitalem Zwilling – beseitigt Abweichungen zwischen 2D-Planung und Realität in der Halle.',
           technologies: ['C#', 'Unity'],
           highlights: ['Produktive App', '3D Digital Twin'],
           git: 'https://github.com/Morn98/CarrierTracking',
@@ -696,7 +696,7 @@ export const translations = {
           name: 'TypeRush',
           period: '2025',
           description:
-            'Schnelle Tipp-Challenge-Web-App mit zufälligen Texten, mehreren Zeitmodi und lokalem Leaderboard.',
+            'Web-App für Tipp-Wettbewerbe auf Zeit mit zufälligen Texten, mehreren Zeitmodi und lokalem Leaderboard.',
           technologies: ['React', 'Vite'],
           highlights: ['Lokal im Browser', 'Leaderboard', 'Deutsch & Englisch', 'Random Word API'],
           git: 'https://github.com/Morn98/TypeRush',
@@ -715,7 +715,7 @@ export const translations = {
     contact: {
       heading: 'Kontakt',
       description:
-        'Ich freue mich immer über spannende Sicherheitsfragen, Automatisierungsprojekte und neue Zusammenarbeit. Ob Beratung, Freelance-Projekt oder fachlicher Austausch zu Zero-Trust-Architekturen — schreib mir gerne.',
+        'Ich freue mich immer über spannende Sicherheitsfragen, Automatisierungsprojekte und neue Zusammenarbeit. Ob Beratung, Freelance-Projekt oder fachlicher Austausch zu Zero-Trust-Architekturen – schreib mir gerne.',
       emailLabel: 'E-Mail',
       impressum: 'Impressum',
       privacy: 'Datenschutz',

@@ -14,10 +14,6 @@ const Navigation = ({ locale = 'en' }) => {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
   useEffect(() => {
-    document.documentElement.lang = locale;
-  }, [locale]);
-
-  useEffect(() => {
     let ticking = false;
     const handleScroll = () => {
       if (ticking) return;
@@ -68,24 +64,12 @@ const Navigation = ({ locale = 'en' }) => {
         <a href="#home" className="nav-brand">Moritz Nentwig</a>
 
         <div className="nav-right">
-          <ul className={`nav-menu ${isMobileMenuOpen ? 'active' : ''}`}>
-            {navItems.map((item) => (
-              <li key={item.id} className="nav-item">
-                <a
-                  href={`#${item.id}`}
-                  className={`nav-link ${activeSection === item.id ? 'active' : ''}`}
-                  aria-current={activeSection === item.id ? 'true' : undefined}
-                  onClick={() => setIsMobileMenuOpen(false)}
-                >
-                  {item.label}
-                </a>
-              </li>
-            ))}
-          </ul>
-
           <div className="lang-switcher" role="group" aria-label={t.langSwitchAria}>
             <Link
               href="/"
+              hrefLang="en"
+              lang="en"
+              aria-label="English"
               className={`lang-option ${locale === 'en' ? 'active' : ''}`}
               aria-current={locale === 'en' ? 'page' : undefined}
               onClick={() => setIsMobileMenuOpen(false)}
@@ -95,6 +79,9 @@ const Navigation = ({ locale = 'en' }) => {
             <span className="lang-divider" aria-hidden="true">/</span>
             <Link
               href="/de"
+              hrefLang="de"
+              lang="de"
+              aria-label="Deutsch"
               className={`lang-option ${locale === 'de' ? 'active' : ''}`}
               aria-current={locale === 'de' ? 'page' : undefined}
               onClick={() => setIsMobileMenuOpen(false)}
@@ -113,6 +100,21 @@ const Navigation = ({ locale = 'en' }) => {
             <span></span>
             <span></span>
           </button>
+
+          <ul className={`nav-menu ${isMobileMenuOpen ? 'active' : ''}`}>
+            {navItems.map((item) => (
+              <li key={item.id} className="nav-item">
+                <a
+                  href={`#${item.id}`}
+                  className={`nav-link ${activeSection === item.id ? 'active' : ''}`}
+                  aria-current={activeSection === item.id ? 'true' : undefined}
+                  onClick={() => setIsMobileMenuOpen(false)}
+                >
+                  {item.label}
+                </a>
+              </li>
+            ))}
+          </ul>
         </div>
       </div>
     </nav>

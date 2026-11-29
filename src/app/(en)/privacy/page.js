@@ -11,7 +11,11 @@ export default function Privacy() {
   return (
     <div className="legal-page">
       <div className="legal-container">
-        <Link href="/" className="legal-back">← Back to portfolio</Link>
+        <div className="legal-back-links">
+          <Link href="/" className="legal-back">← Portfolio (EN)</Link>
+          <span className="legal-back-sep" aria-hidden="true">·</span>
+          <Link href="/de" className="legal-back">Zurück zum Portfolio (DE)</Link>
+        </div>
         <h1>Privacy Policy / Datenschutzerklärung</h1>
 
         <h2>1. Data Controller</h2>

@@ -1,9 +1,12 @@
-import PortfolioPage from '../../components/PortfolioPage';
+import RootShell, { sharedMetadataBase, sharedViewport } from '../RootShell';
+
+export const viewport = sharedViewport;
 
 export const metadata = {
+  ...sharedMetadataBase,
   title: 'Moritz Nentwig - Softwareentwickler & Security Engineer | Lindau, Bodensee',
   description:
-    'Moritz Nentwig — Softwareentwickler & Security Engineer aus Lindau am Bodensee. M.Sc. Informatik (IT-Sicherheit), CompTIA CySA+ zertifiziert.',
+    'Moritz Nentwig – Softwareentwickler & Security Engineer aus Lindau am Bodensee. M.Sc. Informatik (IT-Sicherheit), CompTIA CySA+ zertifiziert.',
   keywords:
     'Moritz Nentwig, Softwareentwickler, Security Engineer, IT-Sicherheit, Cybersicherheit, Application Security, KI Automatisierung, CompTIA CySA+, Lindau, Bodensee, Deutschland, DevSecOps, React, Next.js, n8n, MCP',
   alternates: {
@@ -21,6 +24,7 @@ export const metadata = {
     description:
       'Softwareentwickler und Security Engineer aus Lindau am Bodensee mit Fokus auf sichere Anwendungen, Security-Architektur und KI-Automatisierung.',
     locale: 'de_DE',
+    alternateLocale: ['en_US'],
     siteName: 'Moritz Nentwig Portfolio',
     images: [
       {
@@ -40,6 +44,6 @@ export const metadata = {
   },
 };
 
-export default function GermanPage() {
-  return <PortfolioPage locale="de" />;
+export default function GermanLayout({ children }) {
+  return <RootShell locale="de">{children}</RootShell>;
 }
