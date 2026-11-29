@@ -1,8 +1,11 @@
 'use client';
 
+import { getTranslations } from '../i18n/translations';
 import './Home.css';
 
-const Home = () => {
+const Home = ({ locale = 'en' }) => {
+  const t = getTranslations(locale).home;
+
   return (
     <section id="home" className="section home-section">
       <div className="home-grid-bg" aria-hidden="true" />
@@ -17,22 +20,25 @@ const Home = () => {
             <h1 className="home-title stagger-2">
               <span className="home-title-typed">Moritz Nentwig</span>
             </h1>
-            <p className="home-subtitle stagger-3">Software Developer &amp; Security Engineer</p>
-            <p className="home-description stagger-4">
-              Security engineer based in Lindau, Germany. I build and operate production-grade applications with security built in from day one.
-              Master's in Computer Science, experience in fintech and banking.
-            </p>
+            <p className="home-subtitle stagger-3">{t.subtitle}</p>
+            <p className="home-description stagger-4">{t.description}</p>
             <div className="home-cta stagger-5">
               <a href="#projects" className="cta-button primary">
-                View Projects
+                {t.ctaProjects}
               </a>
               <a href="#contact" className="cta-button secondary">
-                Get in Touch
+                {t.ctaContact}
               </a>
             </div>
           </div>
           <div className="profile-image-wrapper stagger-1">
-            <img src="/ment.jpeg" alt="Moritz Nentwig - Software Developer and Security Engineer" className="profile-image" width="280" height="280" />
+            <img
+              src="/ment.jpeg"
+              alt={t.photoAlt}
+              className="profile-image"
+              width="280"
+              height="280"
+            />
           </div>
         </div>
       </div>

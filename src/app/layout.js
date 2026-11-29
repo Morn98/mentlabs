@@ -30,6 +30,7 @@ export const metadata = {
     canonical: 'https://www.mentlabs.de/',
     languages: {
       en: 'https://www.mentlabs.de/',
+      de: 'https://www.mentlabs.de/de',
       'x-default': 'https://www.mentlabs.de/',
     },
   },
