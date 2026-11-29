@@ -155,7 +155,7 @@ const Experience = () => {
                     {exp.endDate ? (
                       <><time dateTime={exp.startDate}>{exp.period.split(' - ')[0]}</time> - <time dateTime={exp.endDate}>{exp.period.split(' - ')[1]}</time></>
                     ) : (
-                      <>Starting <time dateTime={exp.startDate}>{exp.period.replace('Starting ', '')}</time></>
+                      <><time dateTime={exp.startDate}>{exp.period.split(' - ')[0]}</time> - {exp.period.split(' - ')[1] || 'Present'}</>
                     )}
                   </span>
                 </div>

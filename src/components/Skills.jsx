@@ -6,7 +6,7 @@ import { FiExternalLink } from 'react-icons/fi';
 const skillCategories = [
   {
     title: 'Development',
-    skills: ['Java', 'Python', 'Typescript', 'SQL', 'React', 'Next.js', 'Angular', 'Docker/Kubernetes & Microservices', 'CI/CD', 'Git', 'AI Development', 'Vibe Coding'],
+    skills: ['Java', 'Python', 'TypeScript', 'SQL', 'React', 'Next.js', 'Angular', 'Docker/Kubernetes & Microservices', 'CI/CD', 'Git', 'AI Development', 'Agentic Engineering'],
   },
   {
     title: 'Enterprise Architecture',
