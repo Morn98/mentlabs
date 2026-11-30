@@ -1,16 +1,14 @@
 'use client';
 
 import { useState, useEffect } from 'react';
+import Link from 'next/link';
+import { getTranslations } from '../i18n/translations';
 import './Navigation.css';
 
-const navItems = [
-  { id: 'skills', label: 'Skills' },
-  { id: 'experience', label: 'Experience' },
-  { id: 'projects', label: 'Projects' },
-  { id: 'contact', label: 'Contact' },
-];
+const Navigation = ({ locale = 'en' }) => {
+  const t = getTranslations(locale).nav;
+  const navItems = t.items;
 
-const Navigation = () => {
   const [activeSection, setActiveSection] = useState(null);
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
@@ -37,11 +35,13 @@ const Navigation = () => {
     handleScroll();
     window.addEventListener('scroll', handleScroll, { passive: true });
     return () => window.removeEventListener('scroll', handleScroll);
-  }, []);
+  }, [navItems]);
 
   useEffect(() => {
     document.body.style.overflow = isMobileMenuOpen ? 'hidden' : '';
-    return () => { document.body.style.overflow = ''; };
+    return () => {
+      document.body.style.overflow = '';
+    };
   }, [isMobileMenuOpen]);
 
   useEffect(() => {
@@ -63,31 +63,59 @@ const Navigation = () => {
       <div className="nav-container">
         <a href="#home" className="nav-brand">Moritz Nentwig</a>
 
-        <button
-          className={`hamburger ${isMobileMenuOpen ? 'active' : ''}`}
-          onClick={toggleMobileMenu}
-          aria-label="Toggle navigation menu"
-          aria-expanded={isMobileMenuOpen}
-        >
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
+        <div className="nav-right">
+          <div className="lang-switcher" role="group" aria-label={t.langSwitchAria}>
+            <Link
+              href="/"
+              hrefLang="en"
+              lang="en"
+              aria-label="English"
+              className={`lang-option ${locale === 'en' ? 'active' : ''}`}
+              aria-current={locale === 'en' ? 'page' : undefined}
+              onClick={() => setIsMobileMenuOpen(false)}
+            >
+              EN
+            </Link>
+            <span className="lang-divider" aria-hidden="true">/</span>
+            <Link
+              href="/de"
+              hrefLang="de"
+              lang="de"
+              aria-label="Deutsch"
+              className={`lang-option ${locale === 'de' ? 'active' : ''}`}
+              aria-current={locale === 'de' ? 'page' : undefined}
+              onClick={() => setIsMobileMenuOpen(false)}
+            >
+              DE
+            </Link>
+          </div>
 
-        <ul className={`nav-menu ${isMobileMenuOpen ? 'active' : ''}`}>
-          {navItems.map((item) => (
-            <li key={item.id} className="nav-item">
-              <a
-                href={`#${item.id}`}
-                className={`nav-link ${activeSection === item.id ? 'active' : ''}`}
-                aria-current={activeSection === item.id ? 'true' : undefined}
-                onClick={() => setIsMobileMenuOpen(false)}
-              >
-                {item.label}
-              </a>
-            </li>
-          ))}
-        </ul>
+          <button
+            className={`hamburger ${isMobileMenuOpen ? 'active' : ''}`}
+            onClick={toggleMobileMenu}
+            aria-label={t.toggleMenuAria}
+            aria-expanded={isMobileMenuOpen}
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+
+          <ul className={`nav-menu ${isMobileMenuOpen ? 'active' : ''}`}>
+            {navItems.map((item) => (
+              <li key={item.id} className="nav-item">
+                <a
+                  href={`#${item.id}`}
+                  className={`nav-link ${activeSection === item.id ? 'active' : ''}`}
+                  aria-current={activeSection === item.id ? 'true' : undefined}
+                  onClick={() => setIsMobileMenuOpen(false)}
+                >
+                  {item.label}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
       </div>
     </nav>
   );

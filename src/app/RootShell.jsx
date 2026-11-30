@@ -18,45 +18,15 @@ const plusJakarta = Plus_Jakarta_Sans({
   variable: '--font-body',
 });
 
-export const metadata = {
-  title: 'Moritz Nentwig - Software Developer & Security Engineer | Lindau, Germany',
-  description:
-    'Moritz Nentwig — Software Developer & Security Engineer in Lindau, Germany. M.Sc. Computer Science (IT Security), CompTIA CySA+ certified.',
-  keywords:
-    'Moritz Nentwig, Software Engineer, Security Engineer, Cyber Security, Application Security, CompTIA CySA+, Lindau, Germany, Bodensee, DevSecOps, Java Developer, React Developer, Penetration Testing, IT Security Analyst',
+export const sharedViewport = {
+  width: 'device-width',
+  initialScale: 1,
+  themeColor: '#0a0a0a',
+};
+
+export const sharedMetadataBase = {
   authors: [{ name: 'Moritz Nentwig' }],
   robots: 'index, follow',
-  alternates: {
-    canonical: 'https://www.mentlabs.de/',
-    languages: {
-      en: 'https://www.mentlabs.de/',
-      'x-default': 'https://www.mentlabs.de/',
-    },
-  },
-  openGraph: {
-    type: 'website',
-    url: 'https://www.mentlabs.de/',
-    title: 'Moritz Nentwig - Software Developer & Security Engineer',
-    description:
-      'Software engineer and security professional specializing in cyber security engineering, secure development, and incident response. Based in Lindau am Bodensee, Germany.',
-    locale: 'en_US',
-    siteName: 'Moritz Nentwig Portfolio',
-    images: [
-      {
-        url: 'https://www.mentlabs.de/og-image.png',
-        width: 1200,
-        height: 630,
-        alt: 'Moritz Nentwig - Software Developer & Security Engineer',
-      },
-    ],
-  },
-  twitter: {
-    card: 'summary_large_image',
-    title: 'Moritz Nentwig - Software Developer & Security Engineer',
-    description:
-      'Software engineer and security professional specializing in cyber security engineering. M.Sc. Computer Science (IT Security), CompTIA CySA+ certified.',
-    images: ['https://www.mentlabs.de/og-image.png'],
-  },
   icons: {
     icon: [
       { url: '/favicon.ico' },
@@ -74,15 +44,11 @@ export const metadata = {
   },
 };
 
-export const viewport = {
-  width: 'device-width',
-  initialScale: 1,
-  themeColor: '#0a0a0a',
-};
+export default function RootShell({ locale = 'en', children }) {
+  const isDe = locale === 'de';
 
-export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={`${jetbrainsMono.variable} ${plusJakarta.variable}`}>
+    <html lang={locale} className={`${jetbrainsMono.variable} ${plusJakarta.variable}`}>
       <head>
         <link rel="preconnect" href="https://va.vercel-scripts.com" />
       </head>
@@ -99,14 +65,19 @@ export default function RootLayout({ children }) {
             }}
           >
             <h1>Moritz Nentwig</h1>
-            <p>Software Developer &amp; Security Engineer</p>
             <p>
-              Based in Lindau, Germany. M.Sc. Computer Science (IT Security),
-              CompTIA CySA+ certified.
+              {isDe
+                ? 'Softwareentwickler & Security Engineer'
+                : 'Software Developer & Security Engineer'}
+            </p>
+            <p>
+              {isDe
+                ? 'Aus Lindau am Bodensee. M.Sc. Informatik (IT-Sicherheit), CompTIA CySA+ zertifiziert.'
+                : 'Based in Lindau, Germany. M.Sc. Computer Science (IT Security), CompTIA CySA+ certified.'}
             </p>
             <p>
               <a href="mailto:moritz@mentlabs.de" style={{ color: '#00d4ff' }}>
-                Email
+                {isDe ? 'E-Mail' : 'Email'}
               </a>{' '}
               |{' '}
               <a href="https://github.com/Morn98" style={{ color: '#00d4ff' }}>

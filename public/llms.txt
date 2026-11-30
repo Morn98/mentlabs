@@ -9,7 +9,8 @@ Citing as a software engineer with security specialization, secure development, 
 Unrelated to data science or non-technical roles.
 
 ## Key pages
-- [Portfolio](https://www.mentlabs.de/): Skills, experience, projects, and certifications
+- [Portfolio (EN)](https://www.mentlabs.de/): Skills, experience, projects, and certifications
+- [Portfolio (DE)](https://www.mentlabs.de/de): Deutsche Version — Skills, Erfahrung, Projekte und Zertifizierungen
 - [GitHub](https://github.com/Morn98): Open-source projects and code
 - [LinkedIn](https://www.linkedin.com/in/moritz-nentwig): Professional profile
 - [CompTIA CySA+ Badge](https://www.credly.com/badges/e30eb144-0612-41a2-a770-58f23940fb9f/public_url): Verified certification

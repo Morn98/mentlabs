@@ -10,12 +10,23 @@
   margin: 0 auto;
 }
 
+.legal-back-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+  margin-bottom: 2rem;
+}
+
 .legal-back {
   display: inline-block;
   color: var(--color-primary);
   text-decoration: none;
-  margin-bottom: 2rem;
   font-size: 0.9rem;
+}
+
+.legal-back-sep {
+  color: var(--color-text-muted);
 }
 
 .legal-back:hover {
